@@ -2899,3 +2899,61 @@ body.lantern-theme #header.sticky .logo-brand .nav-logo {
 #site-footer .back-top {
   top: -56px;
 }
+
+
+
+/* ========================================
+   GREEN-TEAL ACCENTS
+   Keep this block at the bottom of the file.
+   ======================================== */
+
+:root {
+  --accent-teal: #61e2c3;        /* from the CHRISSA geode */
+  --accent-teal-bright: #61e2c3; /* small text on dark backgrounds */
+}
+
+/* Navigation: remove the second line under links. */
+#header .menuzord .menuzord-menu > li > a,
+#header .menuzord .menuzord-menu > li.active > a,
+#header .menuzord .menuzord-menu > li:hover > a {
+  border-bottom-color: transparent !important;
+}
+
+/* Navigation: keep one underline, in teal. */
+#header .menuzord-menu > li:hover > a,
+#header .menuzord-menu > li.active > a,
+#header .menuzord-menu > li > a:focus,
+body.lantern-theme #header .menuzord-menu > li:hover > a,
+body.lantern-theme #header .menuzord-menu > li.active > a,
+body.lantern-theme #header .menuzord-menu > li > a:focus {
+  text-decoration-color: var(--accent-teal);
+}
+
+#header a:focus-visible,
+body.lantern-theme #header a:focus-visible {
+  outline-color: var(--accent-teal);
+}
+
+/* Homepage "Artist Statement" heading. */
+#artist-statement #artist-statement-title,
+body.lantern-theme #artist-statement #artist-statement-title {
+  color: var(--accent-teal) !important;
+}
+
+/* Footer section headings. */
+#site-footer .footer-title,
+body.lantern-theme #site-footer .footer-title {
+  color: var(--accent-teal-bright) !important;
+}
+
+/* Footer links on hover. */
+#site-footer .footer-contact-list a:hover,
+#site-footer .footer-link-list a:hover,
+#site-footer .footer-name:hover,
+#site-footer .back-to-top-text:hover,
+body.lantern-theme #site-footer .footer-contact-list a:hover,
+body.lantern-theme #site-footer .footer-link-list a:hover,
+body.lantern-theme #site-footer .footer-name:hover,
+body.lantern-theme #site-footer .back-to-top-text:hover {
+  color: var(--accent-teal-bright) !important;
+}
