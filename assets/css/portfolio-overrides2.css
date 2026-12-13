@@ -2208,7 +2208,7 @@ body.lantern-theme #header .menuzord-menu > li > a:focus {
   color: #f6f1f7 !important;
 
   text-decoration: underline;
-  text-decoration-color: #c58c93;
+  text-decoration-color: #d2c7da;
   text-decoration-thickness: 2px;
   text-underline-offset: 6px;
 }
@@ -2220,7 +2220,7 @@ body.lantern-theme #header .menuzord .showhide em {
 
 #header a:focus-visible,
 body.lantern-theme #header a:focus-visible {
-  outline: 3px solid #c58c93;
+  outline: 3px solid #d2c7da;
   outline-offset: 4px;
 }
 
@@ -2417,7 +2417,7 @@ body.lantern-theme #artist-statement.artist-statement-band {
 
 #artist-statement #artist-statement-title,
 body.lantern-theme #artist-statement #artist-statement-title {
-  color: #c58c93 !important;
+  color: #d2c7da !important;
 }
 
 #artist-statement .statement-quote p,
@@ -2484,7 +2484,7 @@ body.lantern-theme #site-footer .footer-contact-list a:hover,
 body.lantern-theme #site-footer .footer-link-list a:hover,
 body.lantern-theme #site-footer .footer-name:hover,
 body.lantern-theme #site-footer .back-to-top-text:hover {
-  color: #c58c93 !important;
+  color: #d2c7da !important;
 }
 
 #site-footer a:focus-visible,
