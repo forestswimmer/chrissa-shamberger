@@ -2869,3 +2869,33 @@ body.lantern-theme #header.sticky .logo-brand .nav-logo {
     width: 180px !important;
   }
 }
+
+/* ========================================
+   FOOTER EMBLEM: LARGER AND MORE COMPACT
+   Keep this block at the bottom of the file.
+   ======================================== */
+
+#site-footer .primary-footer {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+#site-footer .footer-brand-row {
+  gap: 16px;          /* space between emblem and name */
+  padding-top: 0;
+  padding-bottom: 24px;
+}
+
+#site-footer .footer-brand-row .footer-logo-link {
+  width: min(100%, 350px);
+}
+
+#site-footer .footer-brand-row .footer-brand-logo {
+  width: 100%;        /* never wider than 350px or the screen */
+  height: auto;
+}
+
+/* Keeps the round up-arrow on the top edge of the footer. */
+#site-footer .back-top {
+  top: -56px;
+}
