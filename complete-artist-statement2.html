@@ -3,96 +3,294 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
+  <meta name="description" content="Artist statement of Chrissa Shamberger: interactive media, learning design, visual art, and storytelling.">
   <title>Artist Statement | Chrissa Shamberger</title>
-
-  <!-- Keep the temporary quotation page out of search results. -->
-  <meta name="robots" content="noindex">
-
   <link rel="shortcut icon" href="assets/img/ico/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Raleway:wght@700&display=swap" rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700;900&display=swap"
-        rel="stylesheet">
+  <style>
+    :root {
+      --navy: #141122;
+      --cream: #fff8ec;
+      --paper: #f7f5f2;
+      --ink: #291b35;
+      --purple: #715f89;
+      --lavender: #9c8bb3;
+      --teal: #48ccb8;   /* change this one line to adjust the teal */
+      --display: "Fraunces", Georgia, serif;
+      --body: Georgia, "Times New Roman", serif;
+    }
 
-  <link href="assets/css/portfolio-overrides.css" rel="stylesheet">
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--navy);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 19px;
+      line-height: 1.85;
+    }
+
+    a:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+
+    /* ---------- Top bar (matches the homepage) ---------- */
+    .top { background: var(--navy); }
+    .top-inner {
+      position: relative;
+      max-width: 1170px;
+      height: 100px;
+      margin: 0 auto;
+      padding: 0 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo img { display: block; position: relative; top: 6px; width: 180px; height: 56px; object-fit: contain; object-position: left center; }
+    .top nav a {
+      display: inline-block;
+      padding: 0 12px;
+      color: #f6f1f7;
+      font: 700 16px "Raleway", sans-serif;
+      text-decoration: none;
+      text-underline-offset: 6px;
+      text-decoration-thickness: 2px;
+    }
+    .top nav a:hover, .top nav a:focus { text-decoration-line: underline; text-decoration-color: #d2c7da; }
+    .menu { display: none; }
+    .menu summary { list-style: none; cursor: pointer; padding: 10px; }
+    .menu summary::-webkit-details-marker { display: none; }
+    .menu summary span { display: block; width: 24px; height: 3px; margin: 4px 0; background: #f6f1f7; }
+
+    @media (max-width: 767px) {
+      .top-inner { height: 68px; }
+      .logo img { width: 145px; height: 48px; }
+      .wide { display: none; }
+      .menu { display: block; }
+      .menu nav { position: absolute; top: 68px; left: 0; right: 0; z-index: 5; background: var(--navy); padding: 8px 0 14px; }
+      .menu nav a { display: block; padding: 10px 24px; }
+    }
+
+    /* ---------- Painting banner ---------- */
+    .banner {
+      position: relative;
+      min-height: 580px;
+      display: flex;
+      align-items: flex-end;
+      background: var(--navy) url("assets/img/hero/lantern-night.jpg") center 62% / cover no-repeat;
+    }
+    .banner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,17,34,0) 35%, rgba(20,17,34,.92) 100%);
+    }
+    .banner div {
+      position: relative;
+      z-index: 1;
+      width: min(760px, 100% - 48px);
+      margin: 0 auto;
+      padding-bottom: 34px;
+      text-align: center;
+      color: var(--cream);
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1.1;
+      text-shadow: 0 2px 14px rgba(0,0,0,.6);
+    }
+    .byline {
+      margin: 8px 0 0;
+      color: var(--teal);
+      font-size: 18px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-shadow: 0 2px 8px rgba(0,0,0,.8);
+    }
+
+    /* ---------- Reading area ---------- */
+    main { background: var(--paper); padding: 72px 24px 80px; }
+    .column { max-width: 700px; margin: 0 auto; }
+    p { margin: 0 0 1.35em; }
+
+    .lead {
+      font-family: var(--display);
+      font-size: clamp(32px, 5vw, 46px);
+      line-height: 1.25;
+      text-align: center;
+      margin-bottom: .9em;
+    }
+
+    h2 {
+      margin: 72px 0 32px;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(30px, 4.6vw, 42px);
+      line-height: 1.25;
+      color: var(--purple);
+      text-align: center;
+    }
+    h2::after, .lead::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 4px;
+      margin: 18px auto 0;
+      border-radius: 4px;
+      background: var(--teal);
+    }
+
+    .question {
+      margin: 56px 0 48px;
+      padding: 8px 0 8px 28px;
+      border-left: 5px solid var(--teal);
+    }
+    .question span { display: block; }
+    .question strong {
+      display: block;
+      margin-top: 8px;
+      font-family: var(--display);
+      font-weight: 400;
+      font-style: italic;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.35;
+      color: var(--purple);
+    }
+
+    /* small trail marker between sections */
+    hr {
+      border: 0;
+      height: 12px;
+      width: 96px;
+      margin: 56px auto;
+      background:
+        radial-gradient(circle, var(--lavender) 5px, transparent 6px) left / 12px 12px no-repeat,
+        radial-gradient(circle, var(--teal) 5px, transparent 6px) center / 12px 12px no-repeat,
+        radial-gradient(circle, var(--purple) 5px, transparent 6px) right / 12px 12px no-repeat;
+    }
+
+    /* ---------- Closing ---------- */
+    .gate {
+      padding: 72px 24px 64px;
+      text-align: center;
+      color: var(--cream);
+      background: radial-gradient(ellipse at 50% 0%, #2d2547 0%, var(--navy) 70%);
+      border-top: 3px solid var(--teal);
+    }
+    .gate p {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(26px, 4vw, 36px);
+      line-height: 1.4;
+    }
+    .gate p + p { color: var(--teal); font-style: italic; }
+    .gate a {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 12px 26px;
+      border-radius: 6px;
+      background: var(--purple);
+      color: #fff;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .gate a:hover { background: #65537d; }
+
+    @media (max-width: 600px) {
+      body { font-size: 17px; line-height: 1.8; }
+      .banner { min-height: 320px; background-position: 62% center; }
+      main { padding-top: 48px; }
+    }
+  </style>
 </head>
 
-<body class="statement-page">
+<body>
 
-  <header class="statement-page-header">
-    <a href="index2.html" class="statement-page-home">
-      Chrissa Shamberger — Home
-    </a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="logo" href="index2.html" aria-label="Chrissa Shamberger, home">
+        <img src="assets/img/geode-thinb.png" alt="Chrissa">
+      </a>
+      <nav class="wide">
+        <a href="index2.html#works">Work</a>
+        <a href="index2.html#about">About</a>
+        <a href="index2.html#experience">Resume</a>
+        <a href="index2.html#contact">Get In Touch</a>
+      </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+        <nav>
+        <a href="index2.html#works">Work</a>
+        <a href="index2.html#about">About</a>
+        <a href="index2.html#experience">Resume</a>
+        <a href="index2.html#contact">Get In Touch</a>
+        </nav>
+      </details>
+    </div>
   </header>
 
-  <main id="main-content" class="statement-page-main">
+  <div class="banner">
+    <div>
+      <h1>Artist Statement</h1>
+      <p class="byline">Chrissa Shamberger</p>
+    </div>
+  </div>
 
-    <h1 class="statement-page-title">Artist Statement</h1>
+  <main>
+    <article class="column">
 
-    <p class="statement-page-intro">
-      Placeholder content: the quotation below is by Erin Hanson
-      and is repeated three times for layout testing. It will be
-      replaced with Chrissa Shamberger’s artist statement.
-    </p>
+      <p class="lead">I create experiences.</p>
 
-    <!-- Placeholder quotation 1 -->
-    <blockquote class="statement-quote">
-      <p>
-        “My goal is to capture the beauty of light during the
-        golden hour and transform ordinary landscapes into
-        extraordinary mosaics of color and texture. I apply
-        oil paints in thick, expressive brushstrokes laid
-        side-by-side, without blending... My goal for each
-        painting is to capture a moment in time so beautiful
-        it makes you catch your breath when you see it.
-        I want my paintings to speak to you again and again,
-        drawing you in, igniting a sense of joy every time
-        you look at them.”
+      <p>A screen can be a place to step into: alive with weather, canopied in light, and full of room to wander. Stepping in should feel like stepping outside.</p>
+
+      <p>To build places like that, I bring a writer’s attention to language, a designer’s creative eye, a librarian’s gift for organization, and a technologist’s grasp of how things work. I work in digital and traditional painting, storyboarding, mobile app design, front-end development, interactive games, documentary video, fiction, plays, and songs.</p>
+
+      <h2>I make wonder clickable.</h2>
+
+      <p>A painted sky becomes a menu. A waterfall becomes a way forward. I sometimes pair thick, impasto-like texture with gouache-inspired linework, letting the poetry of paint meet the clarity of illustration.</p>
+
+      <p>My visual language is painterly, atmospheric, luminous, and a little mischievous. I leave clearings for the eye to rest, then lay out trails to explore: a puzzle to solve, a sound to follow, a flower to identify, a path that opens at a touch.</p>
+
+      <p class="question">
+        <span>At the heart of my work is a question:</span>
+        <strong>How can complex ideas become places people want to enter?</strong>
       </p>
-      <footer class="statement-attribution">— Erin Hanson</footer>
-    </blockquote>
 
-    <!-- Placeholder quotation 2 -->
-    <blockquote class="statement-quote">
-      <p>
-        “My goal is to capture the beauty of light during the
-        golden hour and transform ordinary landscapes into
-        extraordinary mosaics of color and texture. I apply
-        oil paints in thick, expressive brushstrokes laid
-        side-by-side, without blending... My goal for each
-        painting is to capture a moment in time so beautiful
-        it makes you catch your breath when you see it.
-        I want my paintings to speak to you again and again,
-        drawing you in, igniting a sense of joy every time
-        you look at them.”
-      </p>
-      <footer class="statement-attribution">— Erin Hanson</footer>
-    </blockquote>
+      <p>I want to build digital experiences that beckon, with adventure, beauty, and wonder that sweep you right into the picture. Can visual storytelling draw someone into the life of a character, the splendor of an environment, or the challenge of mastering a skill? I give ideas a landscape, the unfamiliar a shape, and curiosity somewhere to go.</p>
 
-    <!-- Placeholder quotation 3 -->
-    <blockquote class="statement-quote">
-      <p>
-        “My goal is to capture the beauty of light during the
-        golden hour and transform ordinary landscapes into
-        extraordinary mosaics of color and texture. I apply
-        oil paints in thick, expressive brushstrokes laid
-        side-by-side, without blending... My goal for each
-        painting is to capture a moment in time so beautiful
-        it makes you catch your breath when you see it.
-        I want my paintings to speak to you again and again,
-        drawing you in, igniting a sense of joy every time
-        you look at them.”
-      </p>
-      <footer class="statement-attribution">— Erin Hanson</footer>
-    </blockquote>
+      <hr>
 
+      <p>I’m drawn to Van Gogh’s charged skies and turbulent water, Erin Hanson’s exuberant palettes, Kazuo Oga’s hand-painted Ghibli landscapes, and Kenard Pak’s spacious scenes, where characters are quietly, deeply present in their surroundings, attuned to the gentle rhythms of nature and space. Their worlds seem to open a door. You look at them and wish you could walk right in.</p>
+
+      <p>Beyond their influence on my visual style, Oliver Jeffers, Tyrus Wong, and David Dean show me how a painterly sensibility can travel between traditional and digital media. In my own work, I seek unexpected harmonies of color and use expressive brushwork to give digital spaces the texture, movement, and immediacy of paint.</p>
+
+      <hr>
+
+      <p>Before I designed interfaces, I taught swimming and took teens rock climbing. In the water and on the rock face, I saw that people don’t just learn by listening. They learn with their legs and lungs.</p>
+
+      <p>My master’s degree in library and information science taught me that people also need a map. I design interfaces like trails: enough markers to guide the way, enough landmarks to build confidence, and enough room to roam, linger, and come upon something wonderful.</p>
+
+      <p>I begin with the people who will encounter my work: students, library staff, French learners, skateboarders, park visitors, and creative writers. What are they trying to accomplish? What do they need to know? Where might they get stuck? And what would make the experience more engaging? Once I know the answers, I weave practical structure, painterly imagery, and playful interaction into a story people can walk through.</p>
+
+      <p>That approach can take many forms: an open-world educational game like <em>The Wildling Quest</em>, interactive nature modules with sound and puzzles for Inniswood Metro Gardens, digital landscapes, JavaScript games, websites, documentaries, and instructional guides. Whatever the form, I want my work to be clear and intuitive, yet always one bend from a hidden gate.</p>
+
+      <hr>
+
+      <p>I believe a well-designed experience can do more than teach facts. It can open the imagination, making the familiar surprising again and the unfamiliar an invitation. It can help people grow in how they imagine, connect, and engage with the world.</p>
+
+      <p>I want people to leave curious, energized, and a little braver, ready to open the next door. I want learning to be a home of wonder, a place people always feel welcome to enter, explore, and make their own.</p>
+
+    </article>
   </main>
 
-  <footer class="statement-page-footer">
-    <a href="index2.html#artist-statement"
-       class="statement-page-return">
-      &larr; Back to the portfolio
-    </a>
+  <footer class="gate">
+    <p>The gate is already open.</p>
+    <p>Further up and further in.</p>
+    <a href="index2.html#artist-statement">&larr; Back to the portfolio</a>
   </footer>
 
 </body>
